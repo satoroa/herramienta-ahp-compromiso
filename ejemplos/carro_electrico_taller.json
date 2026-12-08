@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "nombre": "Carro eléctrico (taller)",
+  "descripcion": "Caso del taller de AHP y programación de compromiso (profesora Patricia Jaramillo, Universidad Nacional de Colombia, Sede Medellín). Datos de la plantilla del taller; los juicios de importancia son ILUSTRATIVOS (un comprador que prioriza seguridad y costo/eficiencia; la plantilla los trae todos en 1): cámbielos por los suyos en la pestaña 2.",
+  "meta": "Carro eléctrico",
+  "alternativas": [
+    "BYD_seal",
+    "Tesla",
+    "Hyundai",
+    "Kia",
+    "Volvo",
+    "Chevrolet"
+  ],
+  "criterios": [
+    {
+      "nombre": "Precio",
+      "unidad": "",
+      "sentido": "min"
+    },
+    {
+      "nombre": "Autonomia",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Tiempo de carga",
+      "unidad": "",
+      "sentido": "min"
+    },
+    {
+      "nombre": "Seguridad",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Tipo de vehiculo",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Maletero",
+      "unidad": "",
+      "sentido": "max"
+    }
+  ],
+  "datos": [
+    [
+      44000.0,
+      570.0,
+      32.0,
+      9.0,
+      7.0,
+      400.0
+    ],
+    [
+      46500.0,
+      630.0,
+      27.0,
+      9.5,
+      7.0,
+      594.0
+    ],
+    [
+      49000.0,
+      520.0,
+      18.0,
+      9.6,
+      8.0,
+      527.0
+    ],
+    [
+      48000.0,
+      540.0,
+      18.0,
+      9.7,
+      8.0,
+      520.0
+    ],
+    [
+      42000.0,
+      480.0,
+      26.0,
+      10.0,
+      9.0,
+      318.0
+    ],
+    [
+      43500.0,
+      510.0,
+      30.0,
+      9.3,
+      10.0,
+      748.0
+    ]
+  ],
+  "grupos": [
+    {
+      "nombre": "Costo_eficiencia",
+      "padre": "Carro eléctrico"
+    },
+    {
+      "nombre": "Capacidad",
+      "padre": "Carro eléctrico"
+    }
+  ],
+  "padres_criterios": {
+    "Precio": "Costo_eficiencia",
+    "Autonomia": "Costo_eficiencia",
+    "Tiempo de carga": "Costo_eficiencia",
+    "Seguridad": "Carro eléctrico",
+    "Tipo de vehiculo": "Capacidad",
+    "Maletero": "Capacidad"
+  },
+  "decisores": [
+    "Decisor 1"
+  ],
+  "pesos_decisores": {
+    "Decisor 1": 1.0
+  },
+  "juicios": {
+    "Carro eléctrico": {
+      "hijos": [
+        "Costo_eficiencia",
+        "Capacidad",
+        "Seguridad"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            3.0,
+            0.5
+          ],
+          [
+            0.3333333333333333,
+            1.0,
+            0.2
+          ],
+          [
+            2.0,
+            5.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Costo_eficiencia": {
+      "hijos": [
+        "Precio",
+        "Autonomia",
+        "Tiempo de carga"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            2.0,
+            4.0
+          ],
+          [
+            0.5,
+            1.0,
+            2.0
+          ],
+          [
+            0.25,
+            0.5,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Capacidad": {
+      "hijos": [
+        "Tipo de vehiculo",
+        "Maletero"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            2.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evaluacion_alternativas": {},
+  "pareadas_alternativas": {},
+  "config": {
+    "metodo_pesos": "vector_propio",
+    "normalizacion_ahp": "minmax_suma",
+    "normalizacion_compromiso": "lineal",
+    "fuente_pesos_compromiso": "iguales",
+    "pesos_compromiso": null,
+    "p": 3.0,
+    "semilla": 42,
+    "n_iter": 1000,
+    "modo_mc": "dirichlet_uniforme",
+    "concentracion_mc": 50.0
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "nombre": "Validación AHP: matriz 5x5 de clase",
+  "descripcion": "CASO DE VALIDACIÓN. Los juicios de la meta son la matriz 5x5 del material de clase. Resultado esperado (pestaña 2, nodo «Meta»): λmáx ≈ 5,31; IC ≈ 0,08; RC ≈ 0,07 (< 0,10: se acepta). Prioridades: C2 es la más importante. Los datos de las 4 alternativas son inventados.",
+  "meta": "Meta",
+  "alternativas": [
+    "Alt A",
+    "Alt B",
+    "Alt C",
+    "Alt D"
+  ],
+  "criterios": [
+    {
+      "nombre": "C1",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "C2",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "C3",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "C4",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "C5",
+      "unidad": "",
+      "sentido": "max"
+    }
+  ],
+  "datos": [
+    [
+      7.0,
+      5.0,
+      8.0,
+      6.0,
+      9.0
+    ],
+    [
+      6.0,
+      8.0,
+      5.0,
+      7.0,
+      4.0
+    ],
+    [
+      9.0,
+      4.0,
+      6.0,
+      5.0,
+      7.0
+    ],
+    [
+      5.0,
+      7.0,
+      9.0,
+      8.0,
+      6.0
+    ]
+  ],
+  "grupos": [],
+  "padres_criterios": {
+    "C1": "Meta",
+    "C2": "Meta",
+    "C3": "Meta",
+    "C4": "Meta",
+    "C5": "Meta"
+  },
+  "decisores": [
+    "Decisor 1"
+  ],
+  "pesos_decisores": {
+    "Decisor 1": 1.0
+  },
+  "juicios": {
+    "Meta": {
+      "hijos": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            0.3333333333333333,
+            5.0,
+            6.0,
+            5.0
+          ],
+          [
+            3.0,
+            1.0,
+            6.0,
+            7.0,
+            6.0
+          ],
+          [
+            0.2,
+            0.16666666666666666,
+            1.0,
+            3.0,
+            1.0
+          ],
+          [
+            0.16666666666666666,
+            0.14285714285714285,
+            0.3333333333333333,
+            1.0,
+            0.25
+          ],
+          [
+            0.2,
+            0.16666666666666666,
+            1.0,
+            4.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evaluacion_alternativas": {},
+  "pareadas_alternativas": {},
+  "config": {
+    "metodo_pesos": "vector_propio",
+    "normalizacion_ahp": "minmax_suma",
+    "normalizacion_compromiso": "lineal",
+    "fuente_pesos_compromiso": "ahp",
+    "pesos_compromiso": null,
+    "p": 3.0,
+    "semilla": 42,
+    "n_iter": 1000,
+    "modo_mc": "dirichlet_uniforme",
+    "concentracion_mc": 50.0
+  }
+}

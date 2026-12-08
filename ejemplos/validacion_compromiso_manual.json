@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "nombre": "Validación compromiso: cálculo manual",
+  "descripcion": "CASO DE VALIDACIÓN, verificable a mano. Ideal = (10, 10); anti-ideal = (2, 2); pesos (0,6; 0,4); p = 3. Distancias normalizadas: A = (0, 1); B = (0,5; 0,5); C = (1, 0). Resultado esperado: L1 = A 0,40 · B 0,50 · C 0,60 (gana A); L2 = A 0,40 · B 0,3606 · C 0,60 (gana B); L∞ = A 0,40 · B 0,30 · C 0,60 (gana B). Conjunto compromiso = {A, B}.",
+  "meta": "Meta",
+  "alternativas": [
+    "A",
+    "B",
+    "C"
+  ],
+  "criterios": [
+    {
+      "nombre": "Criterio 1",
+      "unidad": "",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Criterio 2",
+      "unidad": "",
+      "sentido": "max"
+    }
+  ],
+  "datos": [
+    [
+      10.0,
+      2.0
+    ],
+    [
+      6.0,
+      6.0
+    ],
+    [
+      2.0,
+      10.0
+    ]
+  ],
+  "grupos": [],
+  "padres_criterios": {
+    "Criterio 1": "Meta",
+    "Criterio 2": "Meta"
+  },
+  "decisores": [
+    "Decisor 1"
+  ],
+  "pesos_decisores": {
+    "Decisor 1": 1.0
+  },
+  "juicios": {},
+  "evaluacion_alternativas": {},
+  "pareadas_alternativas": {},
+  "config": {
+    "metodo_pesos": "vector_propio",
+    "normalizacion_ahp": "minmax_suma",
+    "normalizacion_compromiso": "lineal",
+    "fuente_pesos_compromiso": "directo",
+    "pesos_compromiso": [
+      0.6,
+      0.4
+    ],
+    "p": 3.0,
+    "semilla": 42,
+    "n_iter": 1000,
+    "modo_mc": "dirichlet_uniforme",
+    "concentracion_mc": 50.0
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "nombre": "Selección de personal (material del curso)",
+  "descripcion": "Ejemplo del documento «Análisis Multiobjetivo en problemas discretos» (profesora Patricia Jaramillo, UNAL Medellín): 9 candidatos, 5 criterios, pesos 70-80-20-40-50 (se normalizan). Resultados del documento: Félix es dominado por Germán; compromiso (sin Félix) L1/L2/L∞ = Germán 0,21/0,11/0,08 (gana), Carlos 0,25/0,15/0,12 (2.º). Pesos normalizados: 70/260, 80/260, 20/260, 40/260, 50/260.",
+  "meta": "Selección de personal",
+  "alternativas": [
+    "Alberto",
+    "Blanca",
+    "Carlos",
+    "Daniel",
+    "Emilia",
+    "Felix",
+    "Germán",
+    "Hilario",
+    "Irene"
+  ],
+  "criterios": [
+    {
+      "nombre": "Estudios superiores",
+      "unidad": "años",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Experiencia",
+      "unidad": "años",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Edad",
+      "unidad": "años",
+      "sentido": "min"
+    },
+    {
+      "nombre": "Entrevista",
+      "unidad": "0-10",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Prueba psicotécnica",
+      "unidad": "0-10",
+      "sentido": "max"
+    }
+  ],
+  "datos": [
+    [
+      6.0,
+      5.0,
+      28.0,
+      5.0,
+      5.0
+    ],
+    [
+      4.0,
+      2.0,
+      25.0,
+      10.0,
+      9.0
+    ],
+    [
+      7.0,
+      7.0,
+      38.0,
+      5.0,
+      10.0
+    ],
+    [
+      5.0,
+      7.0,
+      35.0,
+      9.0,
+      6.0
+    ],
+    [
+      6.0,
+      1.0,
+      27.0,
+      6.0,
+      7.0
+    ],
+    [
+      5.0,
+      7.0,
+      31.0,
+      7.0,
+      8.0
+    ],
+    [
+      6.0,
+      8.0,
+      30.0,
+      7.0,
+      9.0
+    ],
+    [
+      5.0,
+      6.0,
+      26.0,
+      4.0,
+      8.0
+    ],
+    [
+      3.0,
+      8.0,
+      34.0,
+      8.0,
+      7.0
+    ]
+  ],
+  "grupos": [],
+  "padres_criterios": {
+    "Estudios superiores": "Selección de personal",
+    "Experiencia": "Selección de personal",
+    "Edad": "Selección de personal",
+    "Entrevista": "Selección de personal",
+    "Prueba psicotécnica": "Selección de personal"
+  },
+  "decisores": [
+    "Decisor 1"
+  ],
+  "pesos_decisores": {
+    "Decisor 1": 1.0
+  },
+  "juicios": {},
+  "evaluacion_alternativas": {},
+  "pareadas_alternativas": {},
+  "config": {
+    "metodo_pesos": "vector_propio",
+    "normalizacion_ahp": "minmax_suma",
+    "normalizacion_compromiso": "lineal",
+    "fuente_pesos_compromiso": "directo",
+    "pesos_compromiso": [
+      0.2692307692307692,
+      0.3076923076923077,
+      0.07692307692307693,
+      0.15384615384615385,
+      0.19230769230769232
+    ],
+    "p": 3.0,
+    "semilla": 42,
+    "n_iter": 1000,
+    "modo_mc": "dirichlet_uniforme",
+    "concentracion_mc": 50.0
+  }
+}

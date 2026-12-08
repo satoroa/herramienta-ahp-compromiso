@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "nombre": "Portátiles 10x8 (ficticio)",
+  "descripcion": "Caso FICTICIO (datos inventados) para demostrar el tamaño mínimo pedido en las bases: 10 alternativas y 8 criterios, jerarquía de 2 niveles y AHP grupal con dos decisores. «Modelo J» es dominado.",
+  "meta": "Portátil para ingeniería",
+  "alternativas": [
+    "Modelo A",
+    "Modelo B",
+    "Modelo C",
+    "Modelo D",
+    "Modelo E",
+    "Modelo F",
+    "Modelo G",
+    "Modelo H",
+    "Modelo I",
+    "Modelo J"
+  ],
+  "criterios": [
+    {
+      "nombre": "Precio",
+      "unidad": "millones COP",
+      "sentido": "min"
+    },
+    {
+      "nombre": "Peso",
+      "unidad": "kg",
+      "sentido": "min"
+    },
+    {
+      "nombre": "Batería",
+      "unidad": "horas",
+      "sentido": "max"
+    },
+    {
+      "nombre": "RAM",
+      "unidad": "GB",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Almacenamiento",
+      "unidad": "GB",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Rendimiento",
+      "unidad": "puntaje",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Pantalla",
+      "unidad": "puntaje 1-10",
+      "sentido": "max"
+    },
+    {
+      "nombre": "Garantía",
+      "unidad": "años",
+      "sentido": "max"
+    }
+  ],
+  "datos": [
+    [
+      4.2,
+      1.6,
+      10.0,
+      16.0,
+      512.0,
+      78.0,
+      8.0,
+      2.0
+    ],
+    [
+      3.1,
+      1.9,
+      7.0,
+      8.0,
+      256.0,
+      55.0,
+      6.0,
+      1.0
+    ],
+    [
+      5.5,
+      1.3,
+      14.0,
+      16.0,
+      1000.0,
+      85.0,
+      9.0,
+      3.0
+    ],
+    [
+      2.6,
+      2.2,
+      6.0,
+      8.0,
+      256.0,
+      48.0,
+      5.0,
+      1.0
+    ],
+    [
+      6.8,
+      1.5,
+      12.0,
+      32.0,
+      1000.0,
+      92.0,
+      9.0,
+      2.0
+    ],
+    [
+      3.8,
+      1.7,
+      9.0,
+      16.0,
+      512.0,
+      70.0,
+      7.0,
+      2.0
+    ],
+    [
+      4.9,
+      1.4,
+      11.0,
+      16.0,
+      512.0,
+      80.0,
+      8.0,
+      3.0
+    ],
+    [
+      2.9,
+      2.0,
+      8.0,
+      8.0,
+      512.0,
+      52.0,
+      6.0,
+      2.0
+    ],
+    [
+      7.5,
+      1.2,
+      15.0,
+      32.0,
+      2000.0,
+      95.0,
+      10.0,
+      3.0
+    ],
+    [
+      5.8,
+      1.8,
+      9.0,
+      16.0,
+      512.0,
+      74.0,
+      7.0,
+      1.0
+    ]
+  ],
+  "grupos": [
+    {
+      "nombre": "Economía",
+      "padre": "Portátil para ingeniería"
+    },
+    {
+      "nombre": "Portabilidad",
+      "padre": "Portátil para ingeniería"
+    },
+    {
+      "nombre": "Desempeño",
+      "padre": "Portátil para ingeniería"
+    }
+  ],
+  "padres_criterios": {
+    "Precio": "Economía",
+    "Garantía": "Economía",
+    "Peso": "Portabilidad",
+    "Batería": "Portabilidad",
+    "RAM": "Desempeño",
+    "Almacenamiento": "Desempeño",
+    "Rendimiento": "Desempeño",
+    "Pantalla": "Desempeño"
+  },
+  "decisores": [
+    "Decisor 1",
+    "Decisor 2"
+  ],
+  "pesos_decisores": {
+    "Decisor 1": 1.0,
+    "Decisor 2": 1.0
+  },
+  "juicios": {
+    "Portátil para ingeniería": {
+      "hijos": [
+        "Economía",
+        "Portabilidad",
+        "Desempeño"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            2.0,
+            0.5
+          ],
+          [
+            0.5,
+            1.0,
+            0.3333333333333333
+          ],
+          [
+            2.0,
+            3.0,
+            1.0
+          ]
+        ],
+        "Decisor 2": [
+          [
+            1.0,
+            3.0,
+            1.0
+          ],
+          [
+            0.3333333333333333,
+            1.0,
+            0.3333333333333333
+          ],
+          [
+            1.0,
+            3.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Economía": {
+      "hijos": [
+        "Precio",
+        "Garantía"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            4.0
+          ],
+          [
+            0.25,
+            1.0
+          ]
+        ],
+        "Decisor 2": [
+          [
+            1.0,
+            3.0
+          ],
+          [
+            0.3333333333333333,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Portabilidad": {
+      "hijos": [
+        "Peso",
+        "Batería"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            0.5
+          ],
+          [
+            2.0,
+            1.0
+          ]
+        ],
+        "Decisor 2": [
+          [
+            1.0,
+            0.3333333333333333
+          ],
+          [
+            3.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Desempeño": {
+      "hijos": [
+        "RAM",
+        "Almacenamiento",
+        "Rendimiento",
+        "Pantalla"
+      ],
+      "matrices": {
+        "Decisor 1": [
+          [
+            1.0,
+            2.0,
+            0.3333333333333333,
+            2.0
+          ],
+          [
+            0.5,
+            1.0,
+            0.25,
+            1.0
+          ],
+          [
+            3.0,
+            4.0,
+            1.0,
+            5.0
+          ],
+          [
+            0.5,
+            1.0,
+            0.2,
+            1.0
+          ]
+        ],
+        "Decisor 2": [
+          [
+            1.0,
+            2.0,
+            0.5,
+            3.0
+          ],
+          [
+            0.5,
+            1.0,
+            0.3333333333333333,
+            2.0
+          ],
+          [
+            2.0,
+            3.0,
+            1.0,
+            4.0
+          ],
+          [
+            0.3333333333333333,
+            0.5,
+            0.25,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evaluacion_alternativas": {},
+  "pareadas_alternativas": {},
+  "config": {
+    "metodo_pesos": "vector_propio",
+    "normalizacion_ahp": "minmax_suma",
+    "normalizacion_compromiso": "lineal",
+    "fuente_pesos_compromiso": "ahp",
+    "pesos_compromiso": null,
+    "p": 3.0,
+    "semilla": 42,
+    "n_iter": 1000,
+    "modo_mc": "dirichlet_uniforme",
+    "concentracion_mc": 50.0
+  }
+}
