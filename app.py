@@ -10,7 +10,7 @@ import hashlib
 import io
 import re
 import zipfile
-
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -143,7 +143,9 @@ def barra_lateral(m: dict, errores: list):
         st.divider()
         st.subheader("Archivo del modelo")
         ejemplos = mod.listar_ejemplos()
-        elegido = st.selectbox("Cargar un ejemplo", list(ejemplos), key=f"ej_{ver}",
+        nombres_ej = list(ejemplos)
+        elegido = st.selectbox("Cargar un ejemplo", nombres_ej, key=f"ej_{ver}",
+                               index=nombres_ej.index(m["nombre"]) if m["nombre"] in nombres_ej else 0,
                                help="Modelos listos: incluyen los casos de los talleres del curso.")
         if st.button("Cargar ejemplo", key=f"btn_ej_{ver}"):
             reemplazar_modelo(mod.cargar_ejemplo(ejemplos[elegido]), f"Ejemplo «{elegido}» cargado.")
@@ -195,6 +197,7 @@ def tab_datos(m: dict):
                 if st.button("Usar estos datos (reinicia jerarquía y juicios)", key=f"usar_imp_{ver}"):
                     nuevo = mod.desde_json(mod.a_json(m))
                     mod.aplicar_importacion(nuevo, alts, crits, datos)
+                    nuevo["nombre"], nuevo["descripcion"] = Path(f.name).stem, ""   
                     reemplazar_modelo(nuevo, f"Se importaron {len(alts)} alternativas y {len(crits)} criterios.")
                     st.rerun()
 
