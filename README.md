@@ -4,7 +4,7 @@ Herramienta web (Opción 3 del concurso «Herramientas para Introducción al An�
 Universidad Nacional de Colombia, Sede Medellín). Ordena un conjunto finito de alternativas evaluadas en varios
 criterios con **AHP** y con **programación de compromiso discreta**, y compara ambos resultados.
 
-**Aplicación publicada:** https://ahp-compromiso-iad.streamlit.app/
+**Aplicación publicada:** https://herramienta-ahp-compromiso-iad.streamlit.app/
 
 ## Ejecutar
 
