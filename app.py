@@ -196,6 +196,7 @@ def tab_datos(m: dict):
                     st.warning(a)
                 if st.button("Usar estos datos (reinicia jerarquía y juicios)", key=f"usar_imp_{ver}"):
                     nuevo = mod.desde_json(mod.a_json(m))
+                    nuevo["meta"] = "Meta" if "Meta" not in [c["nombre"] for c in crits] else "Meta del problema"   
                     mod.aplicar_importacion(nuevo, alts, crits, datos)
                     nuevo["nombre"], nuevo["descripcion"] = Path(f.name).stem, ""   
                     reemplazar_modelo(nuevo, f"Se importaron {len(alts)} alternativas y {len(crits)} criterios.")
