@@ -91,4 +91,4 @@ arquitectura motor/interfaz, escribir el código inicial de `motor.py`, `modelo.
 y validó los resultados contra ellos y puede explicar los métodos y el código asociado.
 
 ## Autores
-`[COMPLETAR: nombres de los 3 integrantes]`
+`Juan Esteban Herrera, Samuel Toro Agudelo, David Duque Diaz`
