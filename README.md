@@ -5,6 +5,7 @@ Universidad Nacional de Colombia, Sede Medellín). Ordena un conjunto finito de 
 criterios con **AHP** y con **programación de compromiso discreta**, y compara ambos resultados.
 
 **Aplicación publicada:** https://herramienta-ahp-compromiso-iad.streamlit.app/
+**Link Video Demostrativo:** https://youtu.be/KOdCkqGsvH8
 
 ## Ejecutar
 
@@ -94,3 +95,7 @@ pruebas automatizadas ejecutadas por el equipo.
 
 ## Autores
 `Juan Esteban Herrera, Samuel Toro Agudelo, David Duque Diaz`
+
+## Autorización de uso académico
+Los autores, Samuel Toro Agudelo, David Duque Diaz y Juan Esteban Herrera Navarro, autorizamos expresamente el uso, reproducción, modificación, adaptación e integración de esta herramienta con otros recursos de software como material de apoyo para el curso Introducción al Análisis de Decisiones de la Universidad Nacional de Colombia, sede Medellín, en semestres posteriores.
+Esta autorización se concede de manera gratuita y conforme a los términos de la licencia MIT del proyecto.
