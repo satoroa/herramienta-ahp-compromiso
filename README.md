@@ -85,10 +85,12 @@ otras herramientas y distribuida como software de apoyo del curso en semestres s
 - Bases del concurso «Herramientas para Introducción al Análisis de Decisiones».
 
 ## Declaración de uso de IA
-**[REVISAR Y COMPLETAR por el equipo antes de entregar.]** Se usó Claude (Anthropic) como apoyo para: estructurar la
-arquitectura motor/interfaz, escribir el código inicial de `motor.py`, `modelo.py`, `app.py`, `graficos.py`,
-`reportes.py` y las pruebas, y redactar este README. Los métodos se basan en los notebooks del curso; el equipo revisó
-y validó los resultados contra ellos y puede explicar los métodos y el código asociado.
+se usó Claude (Anthropic) como apoyo en la arquitectura, el motor de cálculo, la interfaz, las pruebas
+automáticas y la documentación. Los métodos se tomaron del material del curso. El equipo revisó el código,
+validó los resultados contra los casos del curso; ChatGPT (OpenAI) como apoyo en la revisión del código, la
+ejecución de pruebas, la revisión de resultados y la elaboración del diseño del manual y del informe
+técnico. La verificación se realizó mediante casos teóricos, cálculos manuales, referencias del curso y
+pruebas automatizadas ejecutadas por el equipo.
 
 ## Autores
 `[COMPLETAR: nombres de los 3 integrantes]`
