@@ -93,4 +93,4 @@ técnico. La verificación se realizó mediante casos teóricos, cálculos manua
 pruebas automatizadas ejecutadas por el equipo.
 
 ## Autores
-`[COMPLETAR: nombres de los 3 integrantes]`
+`Juan Esteban Herrera, Samuel Toro Agudelo, David Duque Diaz`
